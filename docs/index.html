@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juan Pablo Cardona | NOC Automation & Software Developer</title>
+  <meta name="description" content="Portafolio profesional de Juan Pablo Cardona — Automatización de redes, desarrollo backend e inteligencia artificial local.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            mono: ['"Fira Code"', '"Roboto Mono"', "Consolas", "monospace"],
+            sans: ['"Inter"', "system-ui", "sans-serif"],
+          },
+          colors: {
+            terminal: {
+              bg: "#0f172a",
+              card: "#1e293b",
+              border: "#334155",
+              green: "#10b981",
+              blue: "#38bdf8",
+              text: "#e2e8f0",
+              muted: "#94a3b8",
+            },
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    details > summary { list-style: none; cursor: pointer; }
+    details > summary::-webkit-details-marker { display: none; }
+    details > summary .arrow { transition: transform 0.2s ease; display: inline-block; }
+    details[open] > summary .arrow { transform: rotate(90deg); }
+    details .content-wrap { overflow: hidden; }
+    details[open] .content-wrap { animation: slideDown 0.25s ease; }
+    @keyframes slideDown {
+      from { opacity: 0; transform: translateY(-6px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-terminal-bg text-terminal-text font-sans antialiased">
+
+  <!-- Nav -->
+  <nav class="fixed top-0 w-full bg-terminal-bg/90 backdrop-blur-sm border-b border-terminal-border z-50">
+    <div class="max-w-4xl mx-auto px-5 py-2.5 flex items-center justify-between">
+      <span class="font-mono text-terminal-green text-sm font-medium">&gt; jpcardona<span class="animate-pulse">_</span></span>
+      <div class="flex gap-5 text-xs font-mono text-terminal-muted">
+        <a href="#about" class="hover:text-terminal-green transition-colors">about</a>
+        <a href="#projects" class="hover:text-terminal-green transition-colors">projects</a>
+        <a href="#skills" class="hover:text-terminal-green transition-colors">skills</a>
+        <a href="#contact" class="hover:text-terminal-green transition-colors">contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero (always visible) + About (collapsible) -->
+  <section class="pt-20 pb-8 px-5">
+    <div class="max-w-4xl mx-auto">
+
+      <!-- Hero -->
+      <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-5 mb-6">
+        <div>
+          <p class="font-mono text-terminal-green text-xs mb-2">
+            <span class="text-terminal-muted">$</span> whoami
+          </p>
+          <h1 class="text-3xl md:text-5xl font-bold font-mono leading-tight">
+            Juan Pablo <span class="text-terminal-green">Cardona</span>
+          </h1>
+          <p class="text-lg text-terminal-muted font-mono mt-1">
+            NOC Automation &amp; Software Developer
+          </p>
+        </div>
+        <div class="flex gap-3 font-mono text-xs flex-wrap">
+          <a href="https://github.com/jpcc-93" target="_blank" rel="noopener"
+             class="px-4 py-2 border border-terminal-green text-terminal-green rounded-lg hover:bg-terminal-green/10 transition-colors">
+            &gt; GitHub
+          </a>
+          <a href="https://linkedin.com/in/juan-cardona1029" target="_blank" rel="noopener"
+             class="px-4 py-2 border border-terminal-blue text-terminal-blue rounded-lg hover:bg-terminal-blue/10 transition-colors">
+            &gt; LinkedIn
+          </a>
+        </div>
+      </div>
+
+      <!-- About (collapsible) -->
+      <details id="about" open>
+        <summary class="font-mono text-xl font-bold mb-4 hover:text-terminal-green transition-colors select-none">
+          <span class="arrow text-terminal-green text-sm mr-2">&#9654;</span>
+          <span class="text-terminal-green">&gt;</span> About Me
+        </summary>
+        <div class="content-wrap">
+          <div class="grid md:grid-cols-3 gap-6 text-sm leading-relaxed">
+            <div class="md:col-span-2 text-terminal-muted">
+              <p class="mb-2">
+                <span class="text-terminal-text font-medium">NOC</span> engineer enfocado en automatización de redes con Python y Netmiko. Combino infraestructura con desarrollo backend e IA local.
+              </p>
+              <p>
+                <span class="text-terminal-text font-medium">Tecnología en Sistematización de Datos.</span>
+              </p>
+            </div>
+            <div class="bg-terminal-card border border-terminal-border rounded-lg p-4 font-mono text-xs space-y-1.5">
+              <p class="text-terminal-green">$ cat profile.json</p>
+              <p class="text-terminal-muted">{</p>
+              <p class="pl-3 text-terminal-muted">"role": <span class="text-terminal-green">"NOC Automation Dev"</span>,</p>
+              <p class="pl-3 text-terminal-muted">"edu": <span class="text-terminal-green">"Sist. de Datos"</span>,</p>
+              <p class="pl-3 text-terminal-muted">"stack": <span class="text-terminal-green">[Python, Angular, Django]</span></p>
+              <p class="text-terminal-muted">}</p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+    </div>
+  </section>
+
+  <!-- Projects (collapsible) -->
+  <section class="py-6 px-5 bg-terminal-card/30 border-y border-terminal-border">
+    <div class="max-w-4xl mx-auto">
+
+      <details id="projects" open>
+        <summary class="font-mono text-xl font-bold mb-6 hover:text-terminal-green transition-colors select-none">
+          <span class="arrow text-terminal-green text-sm mr-2">&#9654;</span>
+          <span class="text-terminal-green">&gt;</span> Projects
+        </summary>
+        <div class="content-wrap">
+          <div class="grid sm:grid-cols-2 gap-4">
+
+            <!-- Project 1 -->
+            <div class="bg-terminal-card border border-terminal-border rounded-lg p-4 hover:border-terminal-green/50 transition-colors group flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-2">
+                  <span class="font-mono text-terminal-green text-sm font-bold">01 &mdash; Monitor NOC</span>
+                  <div class="flex gap-1">
+                    <span class="text-[10px] font-mono px-1.5 py-0.5 bg-terminal-green/10 text-terminal-green rounded">Python</span>
+                    <span class="text-[10px] font-mono px-1.5 py-0.5 bg-terminal-green/10 text-terminal-green rounded">Netmiko</span>
+                    <span class="text-[10px] font-mono px-1.5 py-0.5 bg-terminal-green/10 text-terminal-green rounded">Streamlit</span>
+                  </div>
+                </div>
+                <p class="text-terminal-muted text-xs leading-relaxed mb-2">
+                  Telemetría de red con Python/Netmiko, dashboard en Streamlit y almacenamiento PostgreSQL para monitoreo en tiempo real.
+                </p>
+              </div>
+              <a href="https://github.com/jpcc-93/monitor-noc" target="_blank" rel="noopener"
+                  class="font-mono text-[10px] text-terminal-blue hover:underline mt-1">
+                &gt; repositorio
+              </a>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="bg-terminal-card border border-terminal-border rounded-lg p-4 hover:border-terminal-green/50 transition-colors group flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-2">
+                  <span class="font-mono text-terminal-green text-sm font-bold">02 &mdash; ECODRILLAPP</span>
+                  <div class="flex gap-1">
+                    <span class="text-[10px] font-mono px-1.5 py-0.5 bg-terminal-blue/10 text-terminal-blue rounded">Angular</span>
+                    <span class="text-[10px] font-mono px-1.5 py-0.5 bg-terminal-blue/10 text-terminal-blue rounded">TypeScript</span>
+                  </div>
+                </div>
+                <p class="text-terminal-muted text-xs leading-relaxed mb-2">
+                  Aplicación web para gestión de restaurante/comedor institucional. Diseño intuitivo orientado a operaciones diarias.
+                </p>
+              </div>
+              <span class="font-mono text-[10px] text-terminal-muted italic">proyecto privado</span>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="bg-terminal-card border border-terminal-border rounded-lg p-4 hover:border-terminal-green/50 transition-colors group flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-2">
+                  <span class="font-mono text-terminal-green text-sm font-bold">03 &mdash; Agentes IA</span>
+                  <div class="flex gap-1">
+                    <span class="text-[10px] font-mono px-1.5 py-0.5 bg-terminal-green/10 text-terminal-green rounded">Ollama</span>
+                    <span class="text-[10px] font-mono px-1.5 py-0.5 bg-terminal-green/10 text-terminal-green rounded">OpenClaw</span>
+                    <span class="text-[10px] font-mono px-1.5 py-0.5 bg-terminal-green/10 text-terminal-green rounded">Python</span>
+                  </div>
+                </div>
+                <p class="text-terminal-muted text-xs leading-relaxed mb-2">
+                  Flujos de automatización con OpenClaw y despliegue de LLMs locales con Ollama. Ejecución on-premise sin APIs externas.
+                </p>
+              </div>
+              <a href="https://github.com/jpcc-93/agentes-ia" target="_blank" rel="noopener"
+                  class="font-mono text-[10px] text-terminal-blue hover:underline mt-1">
+                &gt; repositorio
+              </a>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="bg-terminal-card border border-terminal-border rounded-lg p-4 hover:border-terminal-green/50 transition-colors group flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-2">
+                  <span class="font-mono text-terminal-green text-sm font-bold">04 &mdash; Anime Store</span>
+                  <div class="flex gap-1">
+                    <span class="text-[10px] font-mono px-1.5 py-0.5 bg-terminal-green/10 text-terminal-green rounded">Django</span>
+                    <span class="text-[10px] font-mono px-1.5 py-0.5 bg-terminal-green/10 text-terminal-green rounded">Angular</span>
+                    <span class="text-[10px] font-mono px-1.5 py-0.5 bg-terminal-green/10 text-terminal-green rounded">PostgreSQL</span>
+                  </div>
+                </div>
+                <p class="text-terminal-muted text-xs leading-relaxed mb-2">
+                  E-commerce full-stack: Django REST Framework backend + Angular frontend. Productos, carrito y autenticación.
+                </p>
+              </div>
+              <a href="https://github.com/jpcc-93/multiverse-anime-store" target="_blank" rel="noopener"
+                  class="font-mono text-[10px] text-terminal-blue hover:underline mt-1">
+                &gt; repositorio
+              </a>
+            </div>
+
+          </div>
+        </div>
+      </details>
+
+    </div>
+  </section>
+
+  <!-- Skills + Contact (collapsible together) -->
+  <section class="py-6 px-5">
+    <div class="max-w-4xl mx-auto">
+
+      <details id="more" open>
+        <summary class="font-mono text-xl font-bold mb-6 hover:text-terminal-green transition-colors select-none">
+          <span class="arrow text-terminal-green text-sm mr-2">&#9654;</span>
+          <span class="text-terminal-green">&gt;</span> Stack &amp; Contact
+        </summary>
+        <div class="content-wrap">
+          <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-8">
+            <!-- Skills -->
+            <div id="skills">
+              <h2 class="font-mono text-lg font-bold mb-4 text-terminal-muted">
+                <span class="text-terminal-green">&gt;</span> Tech Stack
+              </h2>
+              <div class="flex flex-wrap gap-2">
+                <span class="font-mono text-xs px-3 py-1.5 bg-terminal-card border border-terminal-green/30 text-terminal-green rounded-lg">Python</span>
+                <span class="font-mono text-xs px-3 py-1.5 bg-terminal-card border border-terminal-green/30 text-terminal-green rounded-lg">Angular</span>
+                <span class="font-mono text-xs px-3 py-1.5 bg-terminal-card border border-terminal-green/30 text-terminal-green rounded-lg">Django</span>
+                <span class="font-mono text-xs px-3 py-1.5 bg-terminal-card border border-terminal-green/30 text-terminal-green rounded-lg">PostgreSQL</span>
+                <span class="font-mono text-xs px-3 py-1.5 bg-terminal-card border border-terminal-blue/30 text-terminal-blue rounded-lg">Netmiko</span>
+                <span class="font-mono text-xs px-3 py-1.5 bg-terminal-card border border-terminal-blue/30 text-terminal-blue rounded-lg">Ollama</span>
+                <span class="font-mono text-xs px-3 py-1.5 bg-terminal-card border border-terminal-blue/30 text-terminal-blue rounded-lg">OpenClaw</span>
+                <span class="font-mono text-xs px-3 py-1.5 bg-terminal-card border border-terminal-muted/30 text-terminal-muted rounded-lg">Docker</span>
+              </div>
+            </div>
+
+            <!-- Contact -->
+            <div id="contact" class="shrink-0">
+              <h2 class="font-mono text-lg font-bold mb-4 text-terminal-muted">
+                <span class="text-terminal-green">&gt;</span> Contact
+              </h2>
+              <p class="text-terminal-muted text-xs mb-3">¿Colaboramos? Escríbeme.</p>
+              <div class="space-y-1.5 font-mono text-xs">
+                <a href="mailto:jpcc.993@gmail.com" class="block text-terminal-green hover:underline">
+                  &gt; jpcc.993@gmail.com
+                </a>
+                <a href="https://github.com/jpcc-93" target="_blank" rel="noopener" class="block text-terminal-blue hover:underline">
+                  &gt; github.com/jpcc-93
+                </a>
+                <a href="https://linkedin.com/in/juan-cardona1029" target="_blank" rel="noopener" class="block text-terminal-blue hover:underline">
+                  &gt; linkedin.com/in/juan-cardona1029
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </details>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-terminal-border py-5 px-5 text-center">
+    <p class="text-terminal-muted text-[11px] font-mono">
+      &copy; 2026 Juan Pablo Cardona &mdash; Built with Tailwind CSS
+    </p>
+  </footer>
+
+</body>
+</html>
